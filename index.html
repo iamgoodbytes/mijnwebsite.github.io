@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Snapchat</title>
+
+    <style>
+      body {
+        box-sizing: border-box;
+        margin: 0;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      }
+
+      #hamburger {
+        
+      }
+
+      nav {
+        background-color: white;
+        padding-top: 3em;
+      }
+
+      nav a {
+        text-decoration: none;
+        color: black;
+        font-size: 1em;
+        font-weight: bold;
+        padding: 1em 1em;
+        display: block;
+        text-align: right;
+        border-bottom: 1px solid #eee;
+      }
+
+      nav a:nth-child(2) {
+        border-top: 1px solid #eee;
+      }
+
+      nav a:hover {
+        background-color: #eee;
+      }
+
+      a.logo {
+        border: none;
+        margin-left: auto;
+        margin-bottom: 1em;
+        margin-right: 0.5em;
+        width: 30px;
+        height: 30px;
+        padding: 0;
+        background-image: url(images/ghost_sprite.png);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        display: block;
+      }
+
+      nav a.logo:hover {
+        background-color: transparent;
+      }
+
+      .hamburger {
+        display: inline-block;
+        position: absolute;
+        right: 1em;
+        top: 1em;
+        width: 20px;
+        height: 18px;
+        padding: 0;
+        cursor: pointer;
+      }
+
+      .hamburger span {
+        position: absolute;
+        height: 3px;
+        background-color: black;
+        width: 100%;
+        top: 0;
+        left: 0;
+        cursor: pointer;
+      }
+
+      .slideout {
+        background-color: white;
+      }
+
+      .hamburger span:nth-child(1) {
+        top: 6px;
+      }
+
+      .hamburger span:nth-child(2) {
+        top: 12px;
+      }
+
+      .friends {
+        background-color: yellow;
+        padding: 2em;
+        text-align: center;
+        font-size: 2em;
+      }     
+
+    </style>
+  </head>
+  <body>
+    <nav>
+      <input type="checkbox" id="hamburger" />
+
+      <label for="hamburger" class="hamburger"
+        ><span></span>
+        <span></span>
+        <span></span
+      ></label>
+
+      <div class="slideout">
+        <a href="#" class="logo">&nbsp;</a>
+        <a href="#">Ads</a>
+        <a href="#">Spectacles</a>
+        <a href="#">Filters & Lenses</a>
+        <a href="#">Download</a>
+        <a href="#">Store</a>
+        <a href="#">Stories</a>
+        <a href="#">Map</a>
+        <a href="#">Lens Studio</a>
+        <a href="#">Kit</a>
+        <a href="#">Snapcodes</a>
+      </div>
+    </nav>
+
+    <section class="friends">
+      <h1>Real friends (use CSS)</h1>
+    </section>
+  </body>
+</html>
